@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import ApiStatus from './components/ApiStatus.vue'
+
 /** Update this when the public repository URL is ready. */
 const GITHUB_URL = 'https://github.com/RawanKarroum/retrieval-lab'
 
@@ -28,6 +30,7 @@ const capabilities = [
     <header class="topbar">
       <a class="brand-mark" href="#top">RetrievalLab</a>
       <div class="topbar-actions">
+        <ApiStatus />
         <a
           class="btn btn-ghost"
           :href="GITHUB_URL"
